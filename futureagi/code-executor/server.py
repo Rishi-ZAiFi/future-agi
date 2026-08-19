@@ -241,6 +241,8 @@ def main():
     # User code
     # Pre-import common modules so user code can reference them
     import typing, math, re, collections, datetime, itertools, functools
+import utils.transport
+import utils.session
     exec_globals = {{
         "__builtins__": __builtins__,
         **vars(typing),
